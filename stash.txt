@@ -1,3 +1,4 @@
+# lets you save your uncommitted changes and return to a clean working directory
 git stash - Stash your changes
 git stash push -m "message" - Stash with a message
 git stash list - List all stashes
