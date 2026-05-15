@@ -1,4 +1,3 @@
-# like a label or bookmark for a specific commit
 git tag <tagname> - Create a lightweight tag
 git tag -a <tagname> -m "message" - Create an annotated tag
 git tag <tagname> <commit-hash> - Tag a specific commit
