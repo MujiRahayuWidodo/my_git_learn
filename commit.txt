@@ -1,0 +1,4 @@
+# like a save point in your project
+git commit -m "message" - Commit staged changes with a message
+git commit -a -m "message" - Commit all tracked changes (skip staging)
+git log - See commit history
