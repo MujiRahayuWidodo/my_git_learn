@@ -1,0 +1,20 @@
+Branch
+Checkout
+Clone
+Commit
+Conflict
+Fetch
+Fork
+HEAD
+Index (Staging Area)
+Merge
+Origin
+Pull
+Push
+Rebase
+Remote
+Repository (Repo)
+Stash
+Tag
+Upstream
+Working Directory
