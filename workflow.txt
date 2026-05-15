@@ -1,0 +1,6 @@
+Working Directory - Where you make changes
+git add - Stage changes
+git commit - Save changes to your repository
+git push - Share changes with others
+git status - Check what's going on
+Undo/Amend - Fix mistakes (git restore, git reset, git commit --amend)
